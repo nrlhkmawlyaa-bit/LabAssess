@@ -3,23 +3,11 @@ from pwdlib import PasswordHash
 
 
 class PengelolaPassword:
-    """
-    Mengelola proses hashing dan verifikasi password.
-
-    Encapsulation:
-    Proses hashing dan verifikasi disimpan dalam
-    satu class agar dapat digunakan kembali.
-    """
 
     def __init__(self):
         self._password_hasher = PasswordHash.recommended()
 
     def buat_hash(self, password: str) -> str:
-        """
-        Mengubah password menjadi hash Argon2.
-
-        Password asli tidak disimpan ke database.
-        """
 
         if not password:
             raise ValueError("Password tidak boleh kosong.")
@@ -31,9 +19,6 @@ class PengelolaPassword:
         password_asli: str,
         password_hash: str,
     ) -> bool:
-        """
-        Memeriksa apakah password cocok dengan hash.
-        """
 
         if not password_asli or not password_hash:
             return False
