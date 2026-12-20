@@ -1,0 +1,6147 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+:root {
+
+
+
+  --mhs-burgundy: #482A38;
+
+
+
+  --mhs-wine: #824E65;
+
+
+
+  --mhs-rose: #C99EAD;
+
+
+
+  --mhs-silver: #E8E4E8;
+
+
+
+  --mhs-white: #FFFFFF;
+
+
+
+  --mhs-background: #F8F4F6;
+
+
+
+  --mhs-text: #38323A;
+
+
+
+  --mhs-muted: #8C8189;
+
+
+
+  --mhs-green: #568B70;
+
+
+
+  --mhs-red: #B85C6B;
+
+
+
+}
+
+
+
+
+
+.mahasiswa-dashboard {
+
+
+
+  position: relative;
+
+
+
+  isolation: isolate;
+
+
+
+  display: flex;
+
+
+
+  min-height: 100vh;
+
+
+
+  flex-direction: column;
+
+
+
+  overflow: hidden;
+
+
+
+  padding: 24px 5%;
+
+
+
+  background:
+
+
+
+    radial-gradient(
+
+
+
+      circle at 5% 5%,
+
+
+
+      rgba(201, 158, 173, .19),
+
+
+
+      transparent 28%
+
+
+
+    ),
+
+
+
+    radial-gradient(
+
+
+
+      circle at 95% 40%,
+
+
+
+      rgba(130, 78, 101, .10),
+
+
+
+      transparent 30%
+
+
+
+    ),
+
+
+
+    var(--mhs-background);
+
+
+
+  color: var(--mhs-text);
+
+
+
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+
+
+
+}
+
+
+
+.mahasiswa-dashboard *,
+
+
+
+.mahasiswa-dashboard *::before,
+
+
+
+.mahasiswa-dashboard *::after {
+
+
+
+  box-sizing: border-box;
+
+
+
+}
+
+
+
+.mahasiswa-dashboard,
+
+.mahasiswa-dashboard *,
+
+.mahasiswa-dashboard button,
+
+.mahasiswa-dashboard input,
+
+.mahasiswa-dashboard select,
+
+.mahasiswa-dashboard textarea {
+
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+
+}
+
+
+
+.mahasiswa-dashboard button {
+
+
+
+  font-family: inherit;
+
+
+
+}
+
+
+
+.mahasiswa-decoration {
+
+
+
+  position: absolute;
+
+
+
+  z-index: -1;
+
+
+
+  border-radius: 50%;
+
+
+
+  filter: blur(2px);
+
+
+
+  pointer-events: none;
+
+
+
+}
+
+
+
+.mahasiswa-decoration.one {
+
+
+
+  top: 170px;
+
+
+
+  right: -150px;
+
+
+
+  width: 300px;
+
+
+
+  height: 300px;
+
+
+
+  background: rgba(201, 158, 173, .12);
+
+
+
+}
+
+
+
+.mahasiswa-decoration.two {
+
+
+
+  bottom: 100px;
+
+
+
+  left: -120px;
+
+
+
+  width: 230px;
+
+
+
+  height: 230px;
+
+
+
+  background: rgba(130, 78, 101, .08);
+
+
+
+}
+
+
+
+
+
+.mahasiswa-topbar {
+
+
+
+  position: relative;
+
+
+
+  z-index: 10;
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: space-between;
+
+
+
+  min-height: 76px;
+
+
+
+  padding: 12px 22px;
+
+
+
+  background: rgba(255, 255, 255, .78);
+
+
+
+  border: 1px solid rgba(255, 255, 255, .9);
+
+
+
+  border-radius: 25px;
+
+
+
+  box-shadow:
+
+
+
+    0 8px 25px rgba(72, 42, 56, .06),
+
+
+
+    inset 0 1px 2px rgba(255, 255, 255, .9);
+
+
+
+  backdrop-filter: blur(18px);
+
+
+
+  -webkit-backdrop-filter: blur(18px);
+
+
+
+}
+
+
+
+.mahasiswa-brand {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 12px;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  text-decoration: none;
+
+
+
+}
+
+
+
+.mahasiswa-brand-icon {
+
+
+
+  display: grid;
+
+
+
+  width: 45px;
+
+
+
+  height: 45px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  place-items: center;
+
+
+
+  color: white;
+
+
+
+  background: linear-gradient(
+
+
+
+    145deg,
+
+
+
+    var(--mhs-wine),
+
+
+
+    var(--mhs-burgundy)
+
+
+
+  );
+
+
+
+  border-radius: 15px;
+
+
+
+  box-shadow: 0 5px 12px rgba(72, 42, 56, .19);
+
+
+
+}
+
+
+
+.mahasiswa-brand-name {
+
+
+
+  display: flex;
+
+
+
+  flex-direction: column;
+
+
+
+  gap: 3px;
+
+
+
+  font-size: 19px;
+
+
+
+  font-weight: 800;
+
+
+
+  letter-spacing: -.5px;
+
+
+
+}
+
+
+
+.mahasiswa-brand-name small {
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 9px;
+
+
+
+  font-weight: 700;
+
+
+
+  letter-spacing: 1.5px;
+
+
+
+}
+
+
+
+.mahasiswa-topbar-right {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 18px;
+
+
+
+}
+
+
+
+.mahasiswa-user-profile {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 10px;
+
+
+
+}
+
+
+
+.mahasiswa-avatar {
+
+
+
+  display: grid;
+
+
+
+  width: 42px;
+
+
+
+  height: 42px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  place-items: center;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  background: #F0E2E8;
+
+
+
+  border: 1px solid #E6CED8;
+
+
+
+  border-radius: 14px;
+
+
+
+  font-size: 17px;
+
+
+
+  font-weight: 800;
+
+
+
+}
+
+
+
+.mahasiswa-user-detail {
+
+
+
+  display: flex;
+
+
+
+  flex-direction: column;
+
+
+
+  gap: 4px;
+
+
+
+}
+
+
+
+.mahasiswa-user-detail strong {
+
+
+
+  color: var(--mhs-text);
+
+
+
+  font-size: 12px;
+
+
+
+  font-weight: 750;
+
+
+
+}
+
+
+
+.mahasiswa-user-detail span {
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 11px;
+
+
+
+}
+
+
+
+.mahasiswa-logout-button {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: center;
+
+
+
+  gap: 8px;
+
+
+
+  min-height: 40px;
+
+
+
+  padding: 0 15px;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: #FAF4F7;
+
+
+
+  border: 1px solid #EADDE3;
+
+
+
+  border-radius: 13px;
+
+
+
+  font-size: 12px;
+
+
+
+  font-weight: 700;
+
+
+
+  cursor: pointer;
+
+
+
+  transition: .2s ease;
+
+
+
+}
+
+
+
+.mahasiswa-logout-button:hover {
+
+
+
+  color: white;
+
+
+
+  background: var(--mhs-burgundy);
+
+
+
+  border-color: var(--mhs-burgundy);
+
+
+
+}
+
+
+
+.mahasiswa-mobile-menu-button {
+
+
+
+  display: none;
+
+
+
+  width: 42px;
+
+
+
+  height: 42px;
+
+
+
+  place-items: center;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  background: #F8F1F4;
+
+
+
+  border: 1px solid var(--mhs-silver);
+
+
+
+  border-radius: 13px;
+
+
+
+  cursor: pointer;
+
+
+
+}
+
+
+
+
+
+.mahasiswa-navigation-wrapper {
+
+
+
+  display: flex;
+
+
+
+  justify-content: center;
+
+
+
+  margin: 23px 0 30px;
+
+
+
+}
+
+
+
+.mahasiswa-navigation {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 7px;
+
+
+
+  padding: 7px;
+
+
+
+  background: rgba(255, 255, 255, .82);
+
+
+
+  border: 1px solid white;
+
+
+
+  border-radius: 20px;
+
+
+
+  box-shadow: 0 7px 22px rgba(72, 42, 56, .07);
+
+
+
+  backdrop-filter: blur(15px);
+
+
+
+}
+
+
+
+.mahasiswa-nav-item {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: center;
+
+
+
+  gap: 9px;
+
+
+
+  min-height: 43px;
+
+
+
+  padding: 0 21px;
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  background: transparent;
+
+
+
+  border: none;
+
+
+
+  border-radius: 14px;
+
+
+
+  font-size: 12px;
+
+
+
+  font-weight: 700;
+
+
+
+  cursor: pointer;
+
+
+
+  transition: .22s ease;
+
+
+
+}
+
+
+
+.mahasiswa-nav-item:hover {
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: #F8F1F4;
+
+
+
+}
+
+
+
+.mahasiswa-nav-item.active {
+
+
+
+  color: white;
+
+
+
+  background: linear-gradient(
+
+
+
+    135deg,
+
+
+
+    var(--mhs-wine),
+
+
+
+    var(--mhs-burgundy)
+
+
+
+  );
+
+
+
+  box-shadow: 0 5px 12px rgba(72, 42, 56, .17);
+
+
+
+}
+
+
+
+
+
+.mahasiswa-main-content {
+
+
+
+  width: 100%;
+
+
+
+  max-width: 1450px;
+
+
+
+  flex: 1;
+
+
+
+  margin: 0 auto;
+
+
+
+}
+
+
+
+.mahasiswa-page-toolbar {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: space-between;
+
+
+
+  gap: 15px;
+
+
+
+  margin-bottom: 25px;
+
+
+
+}
+
+
+
+.mahasiswa-page-label,
+
+
+
+.mahasiswa-eyebrow {
+
+
+
+  display: block;
+
+
+
+  margin-bottom: 8px;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  font-size: 9px;
+
+
+
+  font-weight: 800;
+
+
+
+  letter-spacing: 1.7px;
+
+
+
+}
+
+
+
+.mahasiswa-page-toolbar h2 {
+
+
+
+  margin: 0;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 25px;
+
+
+
+  font-weight: 800;
+
+
+
+  letter-spacing: -.7px;
+
+
+
+}
+
+
+
+.mahasiswa-refresh-button {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: center;
+
+
+
+  gap: 9px;
+
+
+
+  min-height: 42px;
+
+
+
+  padding: 0 17px;
+
+
+
+  color: white;
+
+
+
+  background: var(--mhs-burgundy);
+
+
+
+  border: none;
+
+
+
+  border-radius: 13px;
+
+
+
+  font-size: 11px;
+
+
+
+  font-weight: 700;
+
+
+
+  cursor: pointer;
+
+
+
+  transition: .2s ease;
+
+
+
+}
+
+
+
+.mahasiswa-refresh-button:hover:not(:disabled) {
+
+
+
+  background: var(--mhs-wine);
+
+
+
+  transform: translateY(-2px);
+
+
+
+}
+
+
+
+.mahasiswa-refresh-button:disabled {
+
+
+
+  opacity: .6;
+
+
+
+  cursor: not-allowed;
+
+
+
+}
+
+
+
+.mahasiswa-back-button {
+
+
+
+  display: inline-flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 8px;
+
+
+
+  min-height: 39px;
+
+
+
+  margin-bottom: 18px;
+
+
+
+  padding: 0 13px;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: white;
+
+
+
+  border: 1px solid #EADDE4;
+
+
+
+  border-radius: 11px;
+
+
+
+  font-size: 11px;
+
+
+
+  font-weight: 750;
+
+
+
+  cursor: pointer;
+
+
+
+  transition: .2s ease;
+
+
+
+}
+
+
+
+.mahasiswa-back-button:hover {
+
+
+
+  color: white;
+
+
+
+  background: var(--mhs-burgundy);
+
+
+
+  border-color: var(--mhs-burgundy);
+
+
+
+}
+
+
+
+
+
+.mahasiswa-welcome {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  min-height: 235px;
+  margin-bottom: 24px;
+  padding: 35px clamp(24px, 4vw, 48px);
+  overflow: hidden;
+  color: var(--mhs-burgundy);
+  background:
+    radial-gradient(circle at 78% 18%, rgba(201, 158, 173, .28), transparent 26%),
+    radial-gradient(circle at 95% 100%, rgba(130, 78, 101, .13), transparent 32%),
+    linear-gradient(112deg, #FFFDFE 0%, #F8EEF2 54%, #F0DFE7 100%);
+  border: 1px solid rgba(255, 255, 255, .95);
+  border-radius: 28px;
+  box-shadow:
+    0 16px 38px rgba(72, 42, 56, .09),
+    inset 0 1px 0 rgba(255, 255, 255, .95);
+  animation: mahasiswaWelcomeEnter .75s cubic-bezier(.2, .75, .25, 1) both;
+}
+
+.mahasiswa-welcome::before {
+  position: absolute;
+  z-index: -1;
+  top: -105px;
+  right: 24%;
+  width: 300px;
+  height: 300px;
+  border: 1px solid rgba(130, 78, 101, .12);
+  border-radius: 50%;
+  content: "";
+  animation: mahasiswaWelcomeRotate 24s linear infinite;
+  pointer-events: none;
+}
+
+.mahasiswa-welcome::after {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: -95px;
+  width: 360px;
+  height: 190px;
+  background: linear-gradient(135deg, rgba(201, 158, 173, .12), rgba(130, 78, 101, .08));
+  border-radius: 50%;
+  content: "";
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.mahasiswa-welcome-content {
+  position: relative;
+  z-index: 2;
+  max-width: 690px;
+  min-width: 0;
+  animation: mahasiswaWelcomeText .85s .08s both;
+}
+
+.mahasiswa-welcome-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 15px;
+  color: var(--mhs-wine);
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 1.8px;
+}
+
+.mahasiswa-welcome-kicker-dot {
+  width: 8px;
+  height: 8px;
+  background: #B77E96;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(183, 126, 150, .13);
+}
+
+.mahasiswa-welcome h1 {
+  margin: 0 0 11px;
+  color: var(--mhs-burgundy);
+  font-size: clamp(25px, 3.2vw, 37px);
+  font-weight: 850;
+  letter-spacing: -1.35px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.mahasiswa-welcome p {
+  max-width: 510px;
+  margin: 0;
+  color: #81717B;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.mahasiswa-welcome-caption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 19px;
+  color: #987F8C;
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: .15px;
+}
+
+.mahasiswa-welcome-caption-line {
+  width: 25px;
+  height: 2px;
+  flex: 0 0 25px;
+  background: #B77E96;
+  border-radius: 10px;
+}
+
+.mahasiswa-welcome-visual {
+  position: relative;
+  display: grid;
+  width: clamp(180px, 25%, 285px);
+  min-width: 180px;
+  height: 180px;
+  flex: 0 0 auto;
+  place-items: center;
+  animation: mahasiswaWelcomeVisual .9s .12s both;
+}
+
+.mahasiswa-welcome-orbit {
+  position: absolute;
+  border: 1px solid rgba(130, 78, 101, .15);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.mahasiswa-welcome-orbit-one {
+  width: 165px;
+  height: 165px;
+  animation: mahasiswaWelcomeRotate 28s linear infinite;
+}
+
+.mahasiswa-welcome-orbit-two {
+  width: 125px;
+  height: 125px;
+  border-style: dashed;
+  animation: mahasiswaWelcomeRotate 20s linear infinite reverse;
+}
+
+.mahasiswa-welcome-device {
+  position: relative;
+  z-index: 1;
+  width: 125px;
+  transform: translateY(3px);
+  filter: drop-shadow(0 13px 13px rgba(72, 42, 56, .15));
+  animation: mahasiswaDeviceFloat 4s ease-in-out infinite;
+}
+
+.mahasiswa-welcome-device-screen {
+  position: relative;
+  display: flex;
+  height: 94px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: white;
+  background: linear-gradient(145deg, #956B80, #482A38);
+  border: 5px solid #FFFFFF;
+  border-bottom-width: 7px;
+  border-radius: 13px 13px 8px 8px;
+  box-shadow: inset 0 1px 5px rgba(255, 255, 255, .25);
+}
+
+.mahasiswa-welcome-device-top {
+  position: absolute;
+  top: 7px;
+  left: 8px;
+  display: flex;
+  gap: 4px;
+}
+
+.mahasiswa-welcome-device-top span {
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 255, .7);
+  border-radius: 50%;
+}
+
+.mahasiswa-welcome-device-label {
+  font-size: 6px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+.mahasiswa-welcome-device-base {
+  width: 145px;
+  height: 8px;
+  margin-left: -10px;
+  background: linear-gradient(180deg, #E8D8E0, #C8AAB9);
+  border-radius: 2px 2px 9px 9px;
+}
+
+.mahasiswa-welcome-float {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  color: var(--mhs-wine);
+  background: rgba(255, 255, 255, .88);
+  border: 1px solid rgba(255, 255, 255, .95);
+  border-radius: 13px;
+  box-shadow: 0 7px 18px rgba(72, 42, 56, .10);
+  backdrop-filter: blur(10px);
+}
+
+.mahasiswa-welcome-float-one {
+  top: 26px;
+  left: 17px;
+  animation: mahasiswaFloatOne 4.2s ease-in-out infinite;
+}
+
+.mahasiswa-welcome-float-two {
+  right: 8px;
+  bottom: 27px;
+  color: #568B70;
+  animation: mahasiswaFloatTwo 4.8s ease-in-out infinite;
+}
+
+@keyframes mahasiswaWelcomeEnter {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes mahasiswaWelcomeText {
+  from { opacity: 0; transform: translateX(-16px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes mahasiswaWelcomeVisual {
+  from { opacity: 0; transform: translateX(18px) scale(.96); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+@keyframes mahasiswaWelcomeRotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes mahasiswaDeviceFloat {
+  0%, 100% { transform: translateY(3px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes mahasiswaFloatOne {
+  0%, 100% { transform: translateY(0) rotate(-7deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes mahasiswaFloatTwo {
+  0%, 100% { transform: translateY(0) rotate(5deg); }
+  50% { transform: translateY(7px) rotate(-4deg); }
+}
+
+@media (max-width: 640px) {
+  .mahasiswa-welcome {
+    min-height: 0;
+    gap: 8px;
+    padding: 27px 22px;
+    border-radius: 23px;
+  }
+
+  .mahasiswa-welcome-content {
+    max-width: 100%;
+  }
+
+  .mahasiswa-welcome h1 {
+    font-size: clamp(22px, 6vw, 29px);
+  }
+
+  .mahasiswa-welcome p {
+    max-width: 100%;
+    font-size: 11px;
+  }
+
+  .mahasiswa-welcome-caption {
+    align-items: flex-start;
+    font-size: 8px;
+    line-height: 1.6;
+  }
+
+  .mahasiswa-welcome-visual {
+    width: 105px;
+    min-width: 105px;
+    height: 125px;
+    margin-right: -12px;
+    transform: scale(.78);
+    transform-origin: center right;
+  }
+
+  .mahasiswa-welcome-orbit-one {
+    width: 118px;
+    height: 118px;
+  }
+
+  .mahasiswa-welcome-orbit-two {
+    width: 92px;
+    height: 92px;
+  }
+
+  .mahasiswa-welcome-device {
+    transform: scale(.78);
+  }
+
+  .mahasiswa-welcome-float-one {
+    top: 12px;
+    left: 0;
+  }
+
+  .mahasiswa-welcome-float-two {
+    right: 0;
+    bottom: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mahasiswa-welcome,
+  .mahasiswa-welcome-content,
+  .mahasiswa-welcome-visual,
+  .mahasiswa-welcome::before,
+  .mahasiswa-welcome-device,
+  .mahasiswa-welcome-float {
+    animation: none !important;
+  }
+}
+
+.mahasiswa-stat-grid {
+
+
+
+  display: grid;
+
+
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+
+
+  gap: 17px;
+
+
+
+  margin-bottom: 25px;
+
+
+
+}
+
+
+
+.mahasiswa-stat-card {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 16px;
+
+
+
+  min-width: 0;
+
+
+
+  min-height: 122px;
+
+
+
+  padding: 22px;
+
+
+
+  background: rgba(255, 255, 255, .88);
+
+
+
+  border: 1px solid white;
+
+
+
+  border-radius: 21px;
+
+
+
+  box-shadow:
+
+
+
+    0 8px 22px rgba(72, 42, 56, .055),
+
+
+
+    inset 0 1px 2px white;
+
+
+
+  transition: .22s ease;
+
+
+
+}
+
+
+
+.mahasiswa-stat-card:hover {
+
+
+
+  transform: translateY(-4px);
+
+
+
+  box-shadow: 0 13px 27px rgba(72, 42, 56, .09);
+
+
+
+}
+
+
+
+.mahasiswa-stat-icon {
+
+
+
+  display: grid;
+
+
+
+  width: 48px;
+
+
+
+  height: 48px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  place-items: center;
+
+
+
+  border-radius: 16px;
+
+
+
+}
+
+
+
+.mahasiswa-stat-icon.wine {
+
+
+
+  color: #824E65;
+
+
+
+  background: #F1E3E9;
+
+
+
+}
+
+
+
+.mahasiswa-stat-icon.green {
+
+
+
+  color: #568B70;
+
+
+
+  background: #E7F1EB;
+
+
+
+}
+
+
+
+.mahasiswa-stat-icon.rose {
+
+
+
+  color: #A96F87;
+
+
+
+  background: #F6E8EE;
+
+
+
+}
+
+
+
+.mahasiswa-stat-card span {
+
+
+
+  display: block;
+
+
+
+  margin-bottom: 5px;
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 11px;
+
+
+
+  font-weight: 650;
+
+
+
+}
+
+
+
+.mahasiswa-stat-card strong {
+
+
+
+  display: block;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 28px;
+
+
+
+  font-weight: 850;
+
+
+
+  line-height: 1.2;
+
+
+
+}
+
+
+
+.mahasiswa-stat-card .mahasiswa-stat-program {
+
+
+
+  overflow: hidden;
+
+
+
+  font-size: 17px;
+
+
+
+  text-overflow: ellipsis;
+
+
+
+  white-space: nowrap;
+
+
+
+}
+
+
+
+.mahasiswa-stat-card small {
+
+
+
+  display: block;
+
+
+
+  margin-top: 6px;
+
+
+
+  color: #A69AA1;
+
+
+
+  font-size: 10px;
+
+
+
+}
+
+
+
+
+
+.mahasiswa-content-card {
+
+
+
+  min-width: 0;
+
+
+
+  margin-bottom: 22px;
+
+
+
+  padding: 27px;
+
+
+
+  background: rgba(255, 255, 255, .88);
+
+
+
+  border: 1px solid white;
+
+
+
+  border-radius: 23px;
+
+
+
+  box-shadow:
+
+
+
+    0 9px 25px rgba(72, 42, 56, .055),
+
+
+
+    inset 0 1px 2px white;
+
+
+
+}
+
+
+
+.mahasiswa-section-heading {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: space-between;
+
+
+
+  gap: 15px;
+
+
+
+  margin-bottom: 23px;
+
+
+
+}
+
+
+
+.mahasiswa-section-heading h2 {
+
+
+
+  margin: 0 0 7px;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 19px;
+
+
+
+  font-weight: 800;
+
+
+
+}
+
+
+
+.mahasiswa-section-heading p {
+
+
+
+  margin: 0;
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 11px;
+
+
+
+  line-height: 1.7;
+
+
+
+}
+
+
+
+.mahasiswa-text-button {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 7px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  padding: 10px 13px;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: #F8F1F4;
+
+
+
+  border: 1px solid #EDE0E6;
+
+
+
+  border-radius: 11px;
+
+
+
+  font-size: 11px;
+
+
+
+  font-weight: 750;
+
+
+
+  cursor: pointer;
+
+
+
+  transition: .2s ease;
+
+
+
+}
+
+
+
+.mahasiswa-text-button:hover {
+
+
+
+  color: white;
+
+
+
+  background: var(--mhs-burgundy);
+
+
+
+  border-color: var(--mhs-burgundy);
+
+
+
+}
+
+
+
+
+
+.mahasiswa-class-grid {
+
+
+
+  display: grid;
+
+
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+
+
+  gap: 17px;
+
+
+
+}
+
+
+
+.mahasiswa-class-card {
+
+
+
+  display: flex;
+
+
+
+  min-width: 0;
+
+
+
+  min-height: 215px;
+
+
+
+  flex-direction: column;
+
+
+
+  padding: 19px;
+
+
+
+  text-align: left;
+
+
+
+  background: linear-gradient(145deg, #FFFFFF, #FCF8FA);
+
+
+
+  border: 1px solid #F0E6EB;
+
+
+
+  border-radius: 19px;
+
+
+
+  box-shadow: 0 6px 17px rgba(72, 42, 56, .045);
+
+
+
+  cursor: pointer;
+
+
+
+  transition: .23s ease;
+
+
+
+}
+
+
+
+.mahasiswa-class-card:hover {
+
+
+
+  transform: translateY(-5px);
+
+
+
+  border-color: #DCC1CD;
+
+
+
+  box-shadow: 0 13px 27px rgba(72, 42, 56, .09);
+
+
+
+}
+
+
+
+.mahasiswa-class-top {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: space-between;
+
+
+
+  gap: 8px;
+
+
+
+  margin-bottom: 18px;
+
+
+
+}
+
+
+
+.mahasiswa-class-icon {
+
+
+
+  display: grid;
+
+
+
+  width: 43px;
+
+
+
+  height: 43px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  place-items: center;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: #F2E5EB;
+
+
+
+  border-radius: 14px;
+
+
+
+}
+
+
+
+.mahasiswa-status {
+
+
+
+  display: inline-flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 6px;
+
+
+
+  width: fit-content;
+
+
+
+  padding: 6px 9px;
+
+
+
+  border-radius: 20px;
+
+
+
+  font-size: 9px;
+
+
+
+  font-weight: 800;
+
+
+
+  white-space: nowrap;
+
+
+
+}
+
+
+
+.mahasiswa-status.active {
+
+
+
+  color: #4F896C;
+
+
+
+  background: #EAF4EE;
+
+
+
+}
+
+
+
+.mahasiswa-status.inactive {
+
+
+
+  color: #A36C70;
+
+
+
+  background: #F8E9EA;
+
+
+
+}
+
+
+
+.mahasiswa-class-info {
+
+
+
+  min-width: 0;
+
+
+
+  flex: 1;
+
+
+
+}
+
+
+
+.mahasiswa-class-code {
+
+
+
+  display: block;
+
+
+
+  margin-bottom: 6px;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  font-size: 9px;
+
+
+
+  font-weight: 850;
+
+
+
+  letter-spacing: 1.1px;
+
+
+
+}
+
+
+
+.mahasiswa-class-info h3 {
+
+
+
+  margin: 0 0 6px;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 15px;
+
+
+
+  font-weight: 800;
+
+
+
+  line-height: 1.4;
+
+
+
+  overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+.mahasiswa-class-info p {
+
+
+
+  margin: 0;
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 10px;
+
+
+
+}
+
+
+
+.mahasiswa-class-divider {
+
+
+
+  height: 1px;
+
+
+
+  margin: 17px 0 12px;
+
+
+
+  background: #F0E7EC;
+
+
+
+}
+
+
+
+.mahasiswa-class-footer {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: space-between;
+
+
+
+  gap: 8px;
+
+
+
+}
+
+
+
+.mahasiswa-class-footer > div {
+
+
+
+  display: flex;
+
+
+
+  min-width: 0;
+
+
+
+  align-items: center;
+
+
+
+  gap: 7px;
+
+
+
+  color: #887782;
+
+
+
+  font-size: 9px;
+
+
+
+}
+
+
+
+.mahasiswa-class-footer > div span {
+
+
+
+  overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+.mahasiswa-card-arrow {
+
+
+
+  display: grid;
+
+
+
+  width: 31px;
+
+
+
+  height: 31px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  place-items: center;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: #F4E9EE;
+
+
+
+  border-radius: 10px;
+
+
+
+  transition: .2s ease;
+
+
+
+}
+
+
+
+.mahasiswa-class-card:hover .mahasiswa-card-arrow {
+
+
+
+  color: white;
+
+
+
+  background: var(--mhs-burgundy);
+
+
+
+}
+
+
+
+
+
+.mahasiswa-detail-hero {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 19px;
+
+
+
+  min-height: 160px;
+
+
+
+  margin-bottom: 22px;
+
+
+
+  padding: 26px;
+
+
+
+  color: white;
+
+
+
+  background: linear-gradient(
+
+
+
+    120deg,
+
+
+
+    #482A38,
+
+
+
+    #704459 65%,
+
+
+
+    #956B80
+
+
+
+  );
+
+
+
+  border-radius: 23px;
+
+
+
+  box-shadow: 0 12px 27px rgba(72, 42, 56, .13);
+
+
+
+}
+
+
+
+.mahasiswa-detail-hero-icon {
+
+
+
+  display: grid;
+
+
+
+  width: 65px;
+
+
+
+  height: 65px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  place-items: center;
+
+
+
+  color: white;
+
+
+
+  background: rgba(255, 255, 255, .13);
+
+
+
+  border: 1px solid rgba(255, 255, 255, .22);
+
+
+
+  border-radius: 19px;
+
+
+
+}
+
+
+
+.mahasiswa-detail-hero-content {
+
+
+
+  min-width: 0;
+
+
+
+}
+
+
+
+.mahasiswa-detail-hero .mahasiswa-eyebrow {
+
+
+
+  color: #E8C7D4;
+
+
+
+}
+
+
+
+.mahasiswa-detail-hero h2 {
+
+
+
+  margin: 0 0 7px;
+
+
+
+  color: white;
+
+
+
+  font-size: 22px;
+
+
+
+  font-weight: 850;
+
+
+
+  overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+.mahasiswa-detail-hero p {
+
+
+
+  margin: 0 0 12px;
+
+
+
+  color: rgba(255, 255, 255, .76);
+
+
+
+  font-size: 11px;
+
+
+
+}
+
+
+
+
+
+.mahasiswa-module-count {
+
+
+
+  display: inline-flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 7px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  padding: 9px 12px;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: #F7EEF2;
+
+
+
+  border: 1px solid #EDDFE6;
+
+
+
+  border-radius: 11px;
+
+
+
+  font-size: 10px;
+
+
+
+  font-weight: 800;
+
+
+
+}
+
+
+
+.mahasiswa-module-list {
+
+
+
+  display: flex;
+
+
+
+  flex-direction: column;
+
+
+
+  gap: 12px;
+
+
+
+}
+
+
+
+.mahasiswa-module-card {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 16px;
+
+
+
+  width: 100%;
+
+
+
+  min-width: 0;
+
+
+
+  padding: 17px;
+
+
+
+  text-align: left;
+
+
+
+  background: #FFFCFD;
+
+
+
+  border: 1px solid #F0E5EA;
+
+
+
+  border-radius: 16px;
+
+
+
+  cursor: pointer;
+
+
+
+  transition: .22s ease;
+
+
+
+}
+
+
+
+.mahasiswa-module-card:hover {
+
+
+
+  transform: translateX(4px);
+
+
+
+  background: #FCF6F9;
+
+
+
+  border-color: #DCC1CD;
+
+
+
+  box-shadow: 0 7px 18px rgba(72, 42, 56, .055);
+
+
+
+}
+
+
+
+.mahasiswa-module-number {
+
+
+
+  display: grid;
+
+
+
+  width: 49px;
+
+
+
+  height: 49px;
+
+
+
+  flex: 0 0 49px;
+
+
+
+  place-items: center;
+
+
+
+  color: white;
+
+
+
+  background: linear-gradient(145deg, #956B80, #482A38);
+
+
+
+  border-radius: 15px;
+
+
+
+  font-size: 16px;
+
+
+
+  font-weight: 850;
+
+
+
+  box-shadow: 0 5px 12px rgba(72, 42, 56, .13);
+
+
+
+}
+
+
+
+.mahasiswa-module-info {
+
+
+
+  min-width: 0;
+
+
+
+  flex: 1;
+
+
+
+}
+
+
+
+.mahasiswa-module-info > span {
+
+
+
+  display: block;
+
+
+
+  margin-bottom: 5px;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  font-size: 9px;
+
+
+
+  font-weight: 850;
+
+
+
+  letter-spacing: 1px;
+
+
+
+}
+
+
+
+.mahasiswa-module-info h3 {
+
+
+
+  margin: 0 0 6px;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 14px;
+
+
+
+  font-weight: 800;
+
+
+
+  line-height: 1.45;
+
+
+
+  overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+.mahasiswa-module-info p {
+
+
+
+  display: -webkit-box;
+
+
+
+  margin: 0;
+
+
+
+  overflow: hidden;
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 10px;
+
+
+
+  line-height: 1.6;
+
+
+
+  -webkit-box-orient: vertical;
+
+
+
+  line-clamp: 2;
+
+
+
+  -webkit-line-clamp: 2;
+
+
+
+}
+
+
+
+.mahasiswa-module-meta {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  flex-wrap: wrap;
+
+
+
+  gap: 13px;
+
+
+
+  margin-top: 11px;
+
+
+
+}
+
+
+
+.mahasiswa-module-meta span {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 5px;
+
+
+
+  color: #968791;
+
+
+
+  font-size: 9px;
+
+
+
+}
+
+
+
+.mahasiswa-module-arrow {
+
+
+
+  display: grid;
+
+
+
+  width: 34px;
+
+
+
+  height: 34px;
+
+
+
+  flex: 0 0 34px;
+
+
+
+  place-items: center;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: #F3E7ED;
+
+
+
+  border-radius: 11px;
+
+
+
+}
+
+
+
+
+
+.mahasiswa-module-detail-heading {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 18px;
+
+
+
+  padding-bottom: 23px;
+
+
+
+  border-bottom: 1px solid #F0E7EC;
+
+
+
+}
+
+
+
+.mahasiswa-module-number.large {
+
+
+
+  width: 62px;
+
+
+
+  height: 62px;
+
+
+
+  flex-basis: 62px;
+
+
+
+  border-radius: 19px;
+
+
+
+  font-size: 19px;
+
+
+
+}
+
+
+
+.mahasiswa-module-detail-heading h2 {
+
+
+
+  margin: 0 0 7px;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 21px;
+
+
+
+  font-weight: 850;
+
+
+
+  line-height: 1.4;
+
+
+
+  overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+.mahasiswa-module-detail-heading p {
+
+
+
+  margin: 0;
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 11px;
+
+
+
+  line-height: 1.6;
+
+
+
+}
+
+
+
+.mahasiswa-module-description {
+
+
+
+  padding: 23px 0;
+
+
+
+  border-bottom: 1px solid #F0E7EC;
+
+
+
+}
+
+
+
+.mahasiswa-module-description h3 {
+
+
+
+  margin: 0 0 10px;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 13px;
+
+
+
+  font-weight: 800;
+
+
+
+}
+
+
+
+.mahasiswa-module-description p {
+
+
+
+  margin: 0;
+
+
+
+  color: #786B73;
+
+
+
+  font-size: 11px;
+
+
+
+  line-height: 1.9;
+
+
+
+  white-space: pre-wrap;
+
+
+
+  overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+.mahasiswa-attachment-heading {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: space-between;
+
+
+
+  gap: 15px;
+
+
+
+  margin: 23px 0 17px;
+
+
+
+}
+
+
+
+.mahasiswa-attachment-heading h3 {
+
+
+
+  margin: 0 0 6px;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 16px;
+
+
+
+  font-weight: 850;
+
+
+
+}
+
+
+
+.mahasiswa-attachment-heading p {
+
+
+
+  margin: 0;
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 10px;
+
+
+
+  line-height: 1.7;
+
+
+
+}
+
+
+
+
+
+.mahasiswa-file-list {
+
+
+
+  display: flex;
+
+
+
+  flex-direction: column;
+
+
+
+  gap: 11px;
+
+
+
+}
+
+
+
+.mahasiswa-file-item {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 13px;
+
+
+
+  min-width: 0;
+
+
+
+  padding: 14px;
+
+
+
+  background: #FFFCFD;
+
+
+
+  border: 1px solid #EFE4E9;
+
+
+
+  border-radius: 15px;
+
+
+
+  transition: .2s ease;
+
+
+
+}
+
+
+
+.mahasiswa-file-item:hover {
+
+
+
+  border-color: #DCC1CD;
+
+
+
+  box-shadow: 0 5px 15px rgba(72, 42, 56, .045);
+
+
+
+}
+
+
+
+.mahasiswa-file-icon {
+
+
+
+  display: grid;
+
+
+
+  width: 43px;
+
+
+
+  height: 43px;
+
+
+
+  flex: 0 0 43px;
+
+
+
+  place-items: center;
+
+
+
+  color: #824E65;
+
+
+
+  background: #F2E5EB;
+
+
+
+  border-radius: 13px;
+
+
+
+}
+
+
+
+.mahasiswa-file-info {
+
+
+
+  display: flex;
+
+
+
+  min-width: 0;
+
+
+
+  flex: 1;
+
+
+
+  flex-direction: column;
+
+
+
+  gap: 5px;
+
+
+
+}
+
+
+
+.mahasiswa-file-info strong {
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 11px;
+
+
+
+  font-weight: 800;
+
+
+
+  overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+.mahasiswa-file-info span {
+
+
+
+  color: #A1949B;
+
+
+
+  font-size: 9px;
+
+
+
+}
+
+
+
+.mahasiswa-download-button {
+
+
+
+  display: inline-flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: center;
+
+
+
+  gap: 7px;
+
+
+
+  min-height: 37px;
+
+
+
+  flex-shrink: 0;
+
+
+
+  padding: 0 12px;
+
+
+
+  color: white;
+
+
+
+  background: var(--mhs-burgundy);
+
+
+
+  border: none;
+
+
+
+  border-radius: 11px;
+
+
+
+  font-size: 10px;
+
+
+
+  font-weight: 750;
+
+
+
+  cursor: pointer;
+
+
+
+  transition: .2s ease;
+
+
+
+}
+
+
+
+.mahasiswa-download-button:hover:not(:disabled) {
+
+
+
+  background: var(--mhs-wine);
+
+
+
+  transform: translateY(-2px);
+
+
+
+}
+
+
+
+.mahasiswa-download-button:disabled {
+
+
+
+  opacity: .6;
+
+
+
+  cursor: wait;
+
+
+
+}
+
+
+
+.mahasiswa-empty-files {
+
+
+
+  display: flex;
+
+
+
+  min-height: 130px;
+
+
+
+  flex-direction: column;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: center;
+
+
+
+  gap: 10px;
+
+
+
+  color: #A18C97;
+
+
+
+  background: #FCF8FA;
+
+
+
+  border: 1px dashed #E7D7DF;
+
+
+
+  border-radius: 15px;
+
+
+
+  text-align: center;
+
+
+
+}
+
+
+
+.mahasiswa-empty-files p {
+
+
+
+  margin: 0;
+
+
+
+  font-size: 10px;
+
+
+
+}
+
+
+
+
+
+.mahasiswa-loading {
+
+
+
+  display: flex;
+
+
+
+  min-height: 190px;
+
+
+
+  flex-direction: column;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: center;
+
+
+
+  gap: 12px;
+
+
+
+  color: var(--mhs-muted);
+
+
+
+  font-size: 11px;
+
+
+
+  font-weight: 650;
+
+
+
+}
+
+
+
+.spinning {
+
+
+
+  animation: mahasiswaSpin .85s linear infinite;
+
+
+
+}
+
+
+
+@keyframes mahasiswaSpin {
+
+
+
+  to {
+
+
+
+    transform: rotate(360deg);
+
+
+
+  }
+
+
+
+}
+
+
+
+.mahasiswa-empty-state {
+
+
+
+  display: flex;
+
+
+
+  min-height: 230px;
+
+
+
+  flex-direction: column;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: center;
+
+
+
+  padding: 25px;
+
+
+
+  text-align: center;
+
+
+
+}
+
+
+
+.mahasiswa-empty-icon {
+
+
+
+  display: grid;
+
+
+
+  width: 57px;
+
+
+
+  height: 57px;
+
+
+
+  margin-bottom: 14px;
+
+
+
+  place-items: center;
+
+
+
+  color: var(--mhs-wine);
+
+
+
+  background: #F3E6ED;
+
+
+
+  border-radius: 18px;
+
+
+
+}
+
+
+
+.mahasiswa-empty-state h3 {
+
+
+
+  margin: 0;
+
+
+
+  color: var(--mhs-burgundy);
+
+
+
+  font-size: 13px;
+
+
+
+  font-weight: 800;
+
+
+
+}
+
+
+
+.mahasiswa-empty-state p {
+
+
+
+  max-width: 350px;
+
+
+
+  margin: 8px 0 0;
+
+
+
+  color: #968790;
+
+
+
+  font-size: 10px;
+
+
+
+  line-height: 1.8;
+
+
+
+}
+
+
+
+.mahasiswa-error-message {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  gap: 11px;
+
+
+
+  margin-bottom: 17px;
+
+
+
+  padding: 14px 16px;
+
+
+
+  color: #A65F69;
+
+
+
+  background: #FFF5F5;
+
+
+
+  border: 1px solid #F0D9DC;
+
+
+
+  border-radius: 13px;
+
+
+
+  font-size: 11px;
+
+
+
+  line-height: 1.6;
+
+
+
+}
+
+
+
+.mahasiswa-error-message span {
+
+
+
+  min-width: 0;
+
+
+
+  flex: 1;
+
+
+
+}
+
+
+
+.mahasiswa-error-message button {
+
+
+
+  padding: 8px 11px;
+
+
+
+  color: #9B5963;
+
+
+
+  background: white;
+
+
+
+  border: 1px solid #ECCFD3;
+
+
+
+  border-radius: 9px;
+
+
+
+  font-size: 9px;
+
+
+
+  font-weight: 800;
+
+
+
+  cursor: pointer;
+
+
+
+}
+
+
+
+
+
+.mahasiswa-footer {
+
+
+
+  display: flex;
+
+
+
+  align-items: center;
+
+
+
+  justify-content: space-between;
+
+
+
+  gap: 15px;
+
+
+
+  width: 100%;
+
+
+
+  max-width: 1450px;
+
+
+
+  margin: 30px auto 0;
+
+
+
+  padding: 17px 2px 5px;
+
+
+
+  color: #A3969D;
+
+
+
+  font-size: 9px;
+
+
+
+}
+
+
+
+
+
+@media (max-width: 1050px) {
+
+
+
+  .mahasiswa-class-grid {
+
+
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-grid {
+
+
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+  }
+
+
+
+}
+
+
+
+
+
+@media (max-width: 720px) {
+
+
+
+  .mahasiswa-dashboard {
+
+
+
+    padding: 13px;
+
+
+
+  }
+
+
+
+  .mahasiswa-topbar {
+
+
+
+    min-height: 65px;
+
+
+
+    padding: 9px 12px;
+
+
+
+    border-radius: 19px;
+
+
+
+  }
+
+
+
+  .mahasiswa-brand {
+
+
+
+    gap: 8px;
+
+
+
+  }
+
+
+
+  .mahasiswa-brand-icon {
+
+
+
+    width: 39px;
+
+
+
+    height: 39px;
+
+
+
+    border-radius: 12px;
+
+
+
+  }
+
+
+
+  .mahasiswa-brand-name {
+
+
+
+    font-size: 16px;
+
+
+
+  }
+
+
+
+  .mahasiswa-brand-name small {
+
+
+
+    font-size: 7px;
+
+
+
+  }
+
+
+
+  .mahasiswa-topbar-right {
+
+
+
+    gap: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-user-profile {
+
+
+
+    gap: 7px;
+
+
+
+  }
+
+
+
+  .mahasiswa-avatar {
+
+
+
+    width: 36px;
+
+
+
+    height: 36px;
+
+
+
+    border-radius: 11px;
+
+
+
+    font-size: 14px;
+
+
+
+  }
+
+
+
+  .mahasiswa-user-detail strong {
+
+
+
+    max-width: 105px;
+
+
+
+    overflow: hidden;
+
+
+
+    font-size: 9px;
+
+
+
+    text-overflow: ellipsis;
+
+
+
+    white-space: nowrap;
+
+
+
+  }
+
+
+
+  .mahasiswa-user-detail span {
+
+
+
+    font-size: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-logout-button {
+
+
+
+    display: none;
+
+
+
+  }
+
+
+
+  .mahasiswa-mobile-menu-button {
+
+
+
+    display: grid;
+
+
+
+    width: 37px;
+
+
+
+    height: 37px;
+
+
+
+    border-radius: 11px;
+
+
+
+  }
+
+
+
+  .mahasiswa-navigation-wrapper {
+
+
+
+    justify-content: flex-end;
+
+
+
+    margin: 13px 0 20px;
+
+
+
+  }
+
+
+
+  .mahasiswa-navigation {
+
+
+
+    display: none;
+
+
+
+    width: 100%;
+
+
+
+    flex-direction: column;
+
+
+
+    align-items: stretch;
+
+
+
+    padding: 8px;
+
+
+
+    border-radius: 17px;
+
+
+
+  }
+
+
+
+  .mahasiswa-navigation.mobile-open {
+
+
+
+    display: flex;
+
+
+
+  }
+
+
+
+  .mahasiswa-nav-item {
+
+
+
+    justify-content: flex-start;
+
+
+
+    min-height: 42px;
+
+
+
+    padding: 0 14px;
+
+
+
+  }
+
+
+
+  .mahasiswa-page-toolbar {
+
+
+
+    align-items: center;
+
+
+
+    margin-bottom: 17px;
+
+
+
+  }
+
+
+
+  .mahasiswa-page-toolbar h2 {
+
+
+
+    font-size: 20px;
+
+
+
+  }
+
+
+
+  .mahasiswa-page-label {
+
+
+
+    font-size: 8px;
+
+
+
+  }
+
+
+
+  .mahasiswa-refresh-button {
+
+
+
+    min-width: 39px;
+
+
+
+    min-height: 39px;
+
+
+
+    padding: 0 10px;
+
+
+
+    font-size: 0;
+
+
+
+  }
+
+
+
+  .mahasiswa-refresh-button svg {
+
+
+
+    width: 17px;
+
+
+
+  }
+
+
+
+  .mahasiswa-welcome {
+
+
+
+    min-height: 150px;
+
+
+
+    padding: 23px 20px;
+
+
+
+    border-radius: 19px;
+
+
+
+  }
+
+
+
+  .mahasiswa-welcome h1 {
+
+
+
+    font-size: 23px;
+
+
+
+  }
+
+
+
+  .mahasiswa-welcome p {
+
+
+
+    max-width: 230px;
+
+
+
+    font-size: 10px;
+
+
+
+  }
+
+
+
+  .mahasiswa-welcome-icon {
+
+
+
+    width: 57px;
+
+
+
+    height: 57px;
+
+
+
+    border-radius: 17px;
+
+
+
+  }
+
+
+
+  .mahasiswa-welcome-icon svg {
+
+
+
+    width: 30px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-grid {
+
+
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+    gap: 9px;
+
+
+
+    margin-bottom: 17px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-card {
+
+
+
+    min-height: 92px;
+
+
+
+    gap: 10px;
+
+
+
+    padding: 12px;
+
+
+
+    border-radius: 15px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-icon {
+
+
+
+    width: 36px;
+
+
+
+    height: 36px;
+
+
+
+    border-radius: 11px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-icon svg {
+
+
+
+    width: 17px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-card span {
+
+
+
+    font-size: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-card strong {
+
+
+
+    font-size: 22px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-card .mahasiswa-stat-program {
+
+
+
+    font-size: 13px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-card small {
+
+
+
+    font-size: 8px;
+
+
+
+  }
+
+
+
+  .mahasiswa-content-card {
+
+
+
+    padding: 18px 14px;
+
+
+
+    border-radius: 18px;
+
+
+
+  }
+
+
+
+  .mahasiswa-section-heading {
+
+
+
+    align-items: flex-start;
+
+
+
+    gap: 9px;
+
+
+
+    margin-bottom: 17px;
+
+
+
+  }
+
+
+
+  .mahasiswa-section-heading h2 {
+
+
+
+    font-size: 16px;
+
+
+
+  }
+
+
+
+  .mahasiswa-section-heading p {
+
+
+
+    font-size: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-text-button {
+
+
+
+    gap: 4px;
+
+
+
+    padding: 8px;
+
+
+
+    font-size: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-class-grid {
+
+
+
+    grid-template-columns: 1fr;
+
+
+
+    gap: 11px;
+
+
+
+  }
+
+
+
+  .mahasiswa-class-card {
+
+
+
+    min-height: 190px;
+
+
+
+    padding: 16px;
+
+
+
+    border-radius: 16px;
+
+
+
+  }
+
+
+
+  .mahasiswa-detail-hero {
+
+
+
+    align-items: flex-start;
+
+
+
+    gap: 13px;
+
+
+
+    min-height: 130px;
+
+
+
+    padding: 19px 15px;
+
+
+
+    border-radius: 18px;
+
+
+
+  }
+
+
+
+  .mahasiswa-detail-hero-icon {
+
+
+
+    width: 47px;
+
+
+
+    height: 47px;
+
+
+
+    border-radius: 14px;
+
+
+
+  }
+
+
+
+  .mahasiswa-detail-hero-icon svg {
+
+
+
+    width: 23px;
+
+
+
+  }
+
+
+
+  .mahasiswa-detail-hero h2 {
+
+
+
+    font-size: 17px;
+
+
+
+  }
+
+
+
+  .mahasiswa-detail-hero p {
+
+
+
+    font-size: 9px;
+
+
+
+    line-height: 1.6;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-count {
+
+
+
+    padding: 7px 9px;
+
+
+
+    font-size: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-card {
+
+
+
+    align-items: flex-start;
+
+
+
+    gap: 11px;
+
+
+
+    padding: 13px 11px;
+
+
+
+    border-radius: 14px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-number {
+
+
+
+    width: 39px;
+
+
+
+    height: 39px;
+
+
+
+    flex-basis: 39px;
+
+
+
+    border-radius: 12px;
+
+
+
+    font-size: 13px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-info h3 {
+
+
+
+    font-size: 12px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-info p {
+
+
+
+    font-size: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-meta {
+
+
+
+    gap: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-meta span {
+
+
+
+    font-size: 8px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-arrow {
+
+
+
+    width: 29px;
+
+
+
+    height: 29px;
+
+
+
+    flex-basis: 29px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-detail-heading {
+
+
+
+    align-items: flex-start;
+
+
+
+    gap: 12px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-number.large {
+
+
+
+    width: 46px;
+
+
+
+    height: 46px;
+
+
+
+    flex-basis: 46px;
+
+
+
+    border-radius: 14px;
+
+
+
+    font-size: 15px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-detail-heading h2 {
+
+
+
+    font-size: 16px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-detail-heading p {
+
+
+
+    font-size: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-description h3 {
+
+
+
+    font-size: 12px;
+
+
+
+  }
+
+
+
+  .mahasiswa-module-description p {
+
+
+
+    font-size: 10px;
+
+
+
+  }
+
+
+
+  .mahasiswa-attachment-heading {
+
+
+
+    align-items: flex-start;
+
+
+
+    gap: 8px;
+
+
+
+  }
+
+
+
+  .mahasiswa-attachment-heading h3 {
+
+
+
+    font-size: 14px;
+
+
+
+  }
+
+
+
+  .mahasiswa-attachment-heading p {
+
+
+
+    font-size: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-file-item {
+
+
+
+    flex-wrap: wrap;
+
+
+
+    gap: 10px;
+
+
+
+    padding: 11px;
+
+
+
+  }
+
+
+
+  .mahasiswa-file-icon {
+
+
+
+    width: 37px;
+
+
+
+    height: 37px;
+
+
+
+    flex-basis: 37px;
+
+
+
+  }
+
+
+
+  .mahasiswa-file-info strong {
+
+
+
+    font-size: 10px;
+
+
+
+  }
+
+
+
+  .mahasiswa-file-info span {
+
+
+
+    font-size: 8px;
+
+
+
+  }
+
+
+
+  .mahasiswa-download-button {
+
+
+
+    width: 100%;
+
+
+
+    min-height: 36px;
+
+
+
+  }
+
+
+
+  .mahasiswa-footer {
+
+
+
+    flex-direction: column;
+
+
+
+    align-items: flex-start;
+
+
+
+    gap: 6px;
+
+
+
+    margin-top: 20px;
+
+
+
+    font-size: 8px;
+
+
+
+  }
+
+
+
+}
+
+
+
+
+
+@media (max-width: 380px) {
+
+
+
+  .mahasiswa-dashboard {
+
+
+
+    padding: 10px;
+
+
+
+  }
+
+
+
+  .mahasiswa-user-detail {
+
+
+
+    display: none;
+
+
+
+  }
+
+
+
+  .mahasiswa-welcome {
+
+
+
+    padding: 20px 15px;
+
+
+
+  }
+
+
+
+  .mahasiswa-welcome h1 {
+
+
+
+    font-size: 20px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-card {
+
+
+
+    gap: 7px;
+
+
+
+    padding: 9px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-icon {
+
+
+
+    width: 31px;
+
+
+
+    height: 31px;
+
+
+
+  }
+
+
+
+  .mahasiswa-stat-card strong {
+
+
+
+    font-size: 19px;
+
+
+
+  }
+
+
+
+  .mahasiswa-section-heading {
+
+
+
+    flex-direction: column;
+
+
+
+  }
+
+
+
+  .mahasiswa-text-button {
+
+
+
+    align-self: flex-start;
+
+
+
+  }
+
+
+
+}
+
+
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+
+
+  .mahasiswa-dashboard *,
+
+
+
+  .mahasiswa-dashboard *::before,
+
+
+
+  .mahasiswa-dashboard *::after {
+
+
+
+    scroll-behavior: auto !important;
+
+
+
+    animation-duration: .01ms !important;
+
+
+
+    animation-iteration-count: 1 !important;
+
+
+
+    transition-duration: .01ms !important;
+
+
+
+  }
+
+
+
+}
+
+
+
+
+
+.quiz-work-card, .quiz-intro-card { max-width: 100%; }
+
+
+
+.quiz-work-header { display:flex; align-items:flex-start; justify-content:space-between; gap:18px; margin-bottom:20px; }
+
+
+
+.quiz-work-header h2, .quiz-intro-card h2 { margin:0 0 8px; color:var(--mhs-burgundy); font-size:23px; font-weight:800; }
+
+
+
+.quiz-work-header p, .quiz-intro-card > p { margin:0; color:var(--mhs-muted); font-size:12px; line-height:1.7; }
+
+
+
+.quiz-timer { display:flex; align-items:center; gap:9px; padding:12px 16px; border-radius:14px; background:#F3E8EE; color:var(--mhs-burgundy); white-space:nowrap; }
+
+
+
+.quiz-timer strong { font-size:17px; font-variant-numeric:tabular-nums; }
+
+
+
+.quiz-timer.warning { color:#A13F50; background:#FBEAEC; }
+
+
+
+.quiz-save-status { margin:14px 0; color:var(--mhs-green); font-size:11px; font-weight:700; }
+
+
+
+.quiz-question-list { display:flex; flex-direction:column; gap:16px; }
+
+
+
+.quiz-question-card { padding:20px; border:1px solid #F0E5EA; border-radius:17px; background:#FFFCFD; }
+
+
+
+.quiz-question-heading { display:flex; justify-content:space-between; gap:12px; margin-bottom:12px; color:var(--mhs-wine); font-size:10px; font-weight:850; letter-spacing:1px; }
+
+
+
+.quiz-question-heading small { color:var(--mhs-muted); font-size:10px; letter-spacing:0; }
+
+
+
+.quiz-question-card h3 { margin:0 0 17px; color:var(--mhs-burgundy); font-size:14px; line-height:1.7; }
+
+
+
+.quiz-option-list { display:flex; flex-direction:column; gap:9px; }
+
+
+
+.quiz-option { display:flex; align-items:flex-start; gap:11px; padding:12px 14px; border:1px solid #EDE2E8; border-radius:12px; color:#62545D; font-size:12px; line-height:1.6; cursor:pointer; transition:.18s; }
+
+
+
+.quiz-option.selected { border-color:var(--mhs-wine); background:#F8EFF3; color:var(--mhs-burgundy); }
+
+
+
+.quiz-option input { margin-top:3px; accent-color:var(--mhs-wine); }
+
+
+
+.quiz-essay-input { width:100%; padding:13px; resize:vertical; border:1px solid #E8DCE3; border-radius:12px; outline:none; color:var(--mhs-text); background:#fff; font:inherit; font-size:12px; line-height:1.7; }
+
+
+
+.quiz-essay-input:focus { border-color:var(--mhs-wine); box-shadow:0 0 0 3px #824E651A; }
+
+
+
+.quiz-submit-row { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:22px; padding-top:18px; border-top:1px solid #F0E7EC; color:var(--mhs-muted); font-size:11px; }
+
+
+
+.quiz-submit-button, .quiz-start-button { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:44px; padding:0 19px; border:0; border-radius:13px; color:white; background:linear-gradient(135deg,var(--mhs-wine),var(--mhs-burgundy)); font:inherit; font-size:12px; font-weight:750; cursor:pointer; }
+
+
+
+.quiz-submit-button:disabled, .quiz-start-button:disabled { opacity:.6; cursor:not-allowed; }
+
+
+
+.quiz-submitted-notice { display:flex; align-items:center; gap:9px; margin-top:20px; padding:14px; border-radius:12px; color:#47775D; background:#EAF4EE; font-size:12px; font-weight:700; }
+
+
+
+.quiz-info-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:24px 0; }
+
+
+
+.quiz-info-grid > div { display:flex; flex-direction:column; gap:7px; padding:16px; border:1px solid #F0E5EA; border-radius:14px; color:var(--mhs-wine); background:#FFFCFD; }
+
+
+
+.quiz-info-grid span { color:var(--mhs-muted); font-size:10px; }
+
+
+
+.quiz-info-grid strong { color:var(--mhs-burgundy); font-size:12px; }
+
+
+
+.quiz-instruction { display:flex; gap:12px; padding:16px; border-radius:14px; color:var(--mhs-wine); background:#F8F0F4; }
+
+
+
+.quiz-instruction strong { color:var(--mhs-burgundy); font-size:12px; }
+
+
+
+.quiz-instruction p { margin:5px 0 0; color:#81717A; font-size:11px; line-height:1.7; }
+
+
+
+.quiz-start-button { margin-top:22px; }
+
+
+
+.mahasiswa-module-card:disabled { opacity:.65; cursor:not-allowed; transform:none; }
+
+
+
+@media(max-width:720px) { .quiz-work-header { flex-direction:column; } .quiz-info-grid { grid-template-columns:1fr; } .quiz-submit-row { align-items:stretch; flex-direction:column; } .quiz-submit-button { width:100%; } .quiz-question-card { padding:15px; } }
+
+
+
+
+
+.mahasiswa-score-page { display:flex; flex-direction:column; gap:20px; }
+
+
+
+.mahasiswa-score-hero { position:relative; display:flex; align-items:center; justify-content:space-between; min-height:176px; overflow:hidden; padding:27px 34px; border:1px solid rgba(255,255,255,.8); border-radius:24px; background:linear-gradient(112deg,#482A38 0%,#704458 58%,#9A6D80 100%); box-shadow:0 14px 34px rgba(72,42,56,.13); color:#fff; }
+
+
+
+.mahasiswa-score-hero::after { content:""; position:absolute; width:270px; height:270px; right:90px; top:-160px; border:1px solid rgba(255,255,255,.12); border-radius:50%; box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025); }
+
+
+
+.mahasiswa-score-hero-copy { position:relative; z-index:1; max-width:650px; }
+
+
+
+.mahasiswa-score-kicker { display:inline-flex; align-items:center; gap:8px; margin-bottom:12px; color:#F0DCE4; font-size:10px; font-weight:850; letter-spacing:1.5px; }
+
+
+
+.mahasiswa-score-hero h2 { margin:0 0 9px; color:#fff; font-size:clamp(23px,2.4vw,30px); font-weight:800; letter-spacing:-.7px; }
+
+
+
+.mahasiswa-score-hero p { max-width:600px; margin:0; color:rgba(255,255,255,.78); font-size:12px; line-height:1.8; }
+
+
+
+.mahasiswa-score-hero-art { position:relative; z-index:1; display:grid; place-items:center; width:140px; height:120px; flex:0 0 140px; }
+
+
+
+.mahasiswa-score-art-circle { display:grid; place-items:center; width:86px; height:86px; border:1px solid rgba(255,255,255,.34); border-radius:27px; background:rgba(255,255,255,.14); color:#fff; box-shadow:inset 1px 1px 0 rgba(255,255,255,.2),0 12px 24px rgba(35,18,27,.14); transform:rotate(-8deg); backdrop-filter:blur(8px); }
+
+
+
+.mahasiswa-score-art-spark { position:absolute; color:#F2D8E2; font-size:25px; }.mahasiswa-score-art-spark.spark-one { top:3px; right:20px; }.mahasiswa-score-art-spark.spark-two { bottom:5px; left:13px; font-size:19px; }
+
+
+
+.mahasiswa-score-summary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+
+
+
+.mahasiswa-score-summary-card { display:flex; align-items:center; gap:14px; min-width:0; padding:17px 19px; border:1px solid rgba(232,228,232,.9); border-radius:18px; background:rgba(255,255,255,.88); box-shadow:0 8px 22px rgba(72,42,56,.045); }
+
+
+
+.mahasiswa-score-summary-icon { display:grid; place-items:center; width:43px; height:43px; flex:0 0 43px; border-radius:14px; }.mahasiswa-score-summary-icon.total { color:#824E65; background:#F5EAF0; }.mahasiswa-score-summary-icon.published { color:#4F8667; background:#EAF4EE; }.mahasiswa-score-summary-icon.waiting { color:#A4773F; background:#F8F0E3; }
+
+
+
+.mahasiswa-score-summary-card div { display:flex; flex-direction:column; min-width:0; gap:2px; }.mahasiswa-score-summary-card small { color:#8C8189; font-size:10px; font-weight:650; }.mahasiswa-score-summary-card strong { color:#482A38; font-size:23px; line-height:1.2; font-weight:850; }.mahasiswa-score-summary-card div span { color:#A0969D; font-size:9px; }
+
+
+
+.mahasiswa-score-content { padding:26px; }.mahasiswa-score-heading { align-items:center; margin-bottom:22px; }.mahasiswa-score-heading h2 { margin-bottom:6px; }.mahasiswa-score-heading p { max-width:520px; }
+
+
+
+.mahasiswa-score-history-list { display:flex; flex-direction:column; gap:12px; }
+
+
+
+.mahasiswa-score-history-item { display:grid; grid-template-columns:48px minmax(0,1fr) 120px; align-items:center; gap:16px; padding:17px 19px; border:1px solid #F0E7EC; border-radius:17px; background:linear-gradient(110deg,#FFFCFD,#fff); transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
+
+
+
+.mahasiswa-score-history-item:hover { transform:translateY(-2px); border-color:#DFC7D2; box-shadow:0 9px 22px rgba(72,42,56,.065); }
+
+
+
+.mahasiswa-score-history-icon { display:grid; place-items:center; width:46px; height:46px; border-radius:15px; }.mahasiswa-score-history-icon.pre { color:#824E65; background:#F5EAF0; }.mahasiswa-score-history-icon.post { color:#667C9A; background:#EDF1F7; }
+
+
+
+.mahasiswa-score-history-info { min-width:0; }.mahasiswa-score-title-row { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:6px; }.mahasiswa-score-history-type { padding:4px 8px; border-radius:6px; color:#824E65; background:#F5EAF0; font-size:9px; font-weight:850; letter-spacing:.8px; }.mahasiswa-score-history-type.post { color:#607895; background:#EDF1F7; }
+
+
+
+.mahasiswa-score-history-info h3 { margin:0 0 6px; color:#482A38; font-size:14px; font-weight:800; }.mahasiswa-score-history-info p { display:flex; align-items:center; gap:6px; margin:0; color:#948992; font-size:10px; }
+
+
+
+.mahasiswa-score-status { display:inline-flex; align-items:center; padding:4px 9px; border-radius:20px; font-size:9px; font-weight:750; }.mahasiswa-score-status.published { color:#47775D; background:#EAF4EE; }.mahasiswa-score-status.graded { color:#946A35; background:#F8F0E3; }.mahasiswa-score-status.pending_review,.mahasiswa-score-status.submitted { color:#806B79; background:#F1EDF0; }
+
+
+
+.mahasiswa-score-history-result { display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:76px; padding:9px; border-left:1px solid #F0E7EC; text-align:center; }.mahasiswa-score-history-result span { color:#988D95; font-size:9px; font-weight:700; }.mahasiswa-score-history-result strong { margin:2px 0; color:#B7AAB2; font-size:24px; line-height:1.15; font-weight:850; font-variant-numeric:tabular-nums; }.mahasiswa-score-history-result small { color:#B0A5AC; font-size:8px; }.mahasiswa-score-history-result.is-published strong { color:#4F8667; }.mahasiswa-score-history-result.is-published small { color:#639276; }
+
+
+
+.mahasiswa-score-footnote { display:flex; align-items:center; gap:8px; margin-top:17px; padding:11px 13px; border-radius:11px; color:#8B7883; background:#FAF6F8; font-size:10px; line-height:1.5; }
+
+
+
+.mahasiswa-score-empty { padding:40px 18px; }
+
+
+
+@media(max-width:760px) { .mahasiswa-score-hero { min-height:155px; padding:23px; }.mahasiswa-score-hero-art { width:90px; height:95px; flex-basis:90px; }.mahasiswa-score-art-circle { width:68px; height:68px; border-radius:22px; }.mahasiswa-score-summary { grid-template-columns:1fr; gap:10px; }.mahasiswa-score-summary-card { padding:13px 15px; }.mahasiswa-score-content { padding:19px; }.mahasiswa-score-heading { align-items:flex-start; }.mahasiswa-score-history-item { grid-template-columns:42px minmax(0,1fr); gap:12px; padding:14px; }.mahasiswa-score-history-icon { width:40px; height:40px; }.mahasiswa-score-history-result { grid-column:2; align-items:flex-start; min-height:0; padding:9px 0 0; border-top:1px solid #F0E7EC; border-left:0; text-align:left; }.mahasiswa-score-history-result strong { font-size:21px; }.mahasiswa-score-title-row { gap:6px; } }
+
+
+
+@media(max-width:430px) { .mahasiswa-score-hero-art { display:none; }.mahasiswa-score-hero { padding:21px; }.mahasiswa-score-hero h2 { font-size:23px; }.mahasiswa-score-heading .mahasiswa-refresh-button { width:100%; justify-content:center; } }
+
+/* =========================================================
+   TAMBAHAN: KARTU RIWAYAT NILAI PER MATA KULIAH, KELAS, MODUL
+   Aturan lama dipertahankan; bagian ini hanya menambahkan gaya.
+   ========================================================= */
+
+.mahasiswa-course-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.mahasiswa-course-history-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #EADDE4;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #FFFFFF, #FFFBFD);
+  box-shadow: 0 8px 22px rgba(72, 42, 56, .055);
+}
+
+.mahasiswa-course-history-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 22px;
+  background: linear-gradient(115deg, #F8F0F4, #FFF9FB);
+  border-bottom: 1px solid #EFE3E9;
+}
+
+.mahasiswa-course-history-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  color: #824E65;
+  background: #F0E1E8;
+  border: 1px solid #E8D2DC;
+  border-radius: 15px;
+}
+
+.mahasiswa-course-history-title {
+  min-width: 0;
+  flex: 1;
+}
+
+.mahasiswa-course-history-title > span {
+  display: block;
+  margin-bottom: 5px;
+  color: #824E65;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .8px;
+}
+
+.mahasiswa-course-history-title h3 {
+  margin: 0;
+  color: #482A38;
+  font-size: 17px;
+  font-weight: 850;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.mahasiswa-course-history-count {
+  flex-shrink: 0;
+  padding: 7px 11px;
+  color: #824E65;
+  background: #FFFFFF;
+  border: 1px solid #EADDE4;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.mahasiswa-course-history-modules {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 19px;
+}
+
+.mahasiswa-module-history {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #F0E5EA;
+  border-radius: 16px;
+  background: #FFFCFD;
+}
+
+.mahasiswa-module-history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 13px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #F0E7EC;
+}
+
+.mahasiswa-module-history-heading > div {
+  min-width: 0;
+}
+
+.mahasiswa-module-history-heading > div > span {
+  display: block;
+  margin-bottom: 5px;
+  color: #A06D84;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 1px;
+}
+
+.mahasiswa-module-history-heading h4 {
+  margin: 0;
+  color: #482A38;
+  font-size: 14px;
+  font-weight: 850;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.mahasiswa-module-history-heading > span {
+  flex-shrink: 0;
+  padding: 6px 9px;
+  color: #806B79;
+  background: #F5EEF2;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 750;
+}
+
+.mahasiswa-score-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mahasiswa-score-history-item {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr) 118px;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 15px 17px;
+  border: 1px solid #F0E5EA;
+  border-radius: 15px;
+  background: #FFFFFF;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.mahasiswa-score-history-item:hover {
+  border-color: #DCC1CD;
+  box-shadow: 0 6px 16px rgba(72, 42, 56, .055);
+  transform: translateY(-1px);
+}
+
+.mahasiswa-score-history-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+}
+
+.mahasiswa-score-history-icon.pre {
+  color: #824E65;
+  background: #F4E8EE;
+}
+
+.mahasiswa-score-history-icon.post {
+  color: #568B70;
+  background: #EAF3ED;
+}
+
+.mahasiswa-score-history-info {
+  min-width: 0;
+}
+
+.mahasiswa-score-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mahasiswa-score-history-type {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 7px;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: .5px;
+}
+
+.mahasiswa-score-history-type.pre {
+  color: #824E65;
+  background: #F4E8EE;
+}
+
+.mahasiswa-score-history-type.post {
+  color: #4F8667;
+  background: #EAF4EE;
+}
+
+.mahasiswa-score-history-info h3 {
+  margin: 6px 0;
+  color: #482A38;
+  font-size: 13px;
+  font-weight: 850;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.mahasiswa-score-history-info p {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 7px;
+  color: #948992;
+  font-size: 10px;
+}
+
+.mahasiswa-score-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 750;
+}
+
+.mahasiswa-score-status.published {
+  color: #47775D;
+  background: #EAF4EE;
+}
+
+.mahasiswa-score-status.graded {
+  color: #946A35;
+  background: #F8F0E3;
+}
+
+.mahasiswa-score-status.pending_review,
+.mahasiswa-score-status.submitted {
+  color: #806B79;
+  background: #F1EDF0;
+}
+
+.mahasiswa-score-history-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 76px;
+  padding: 9px;
+  border-left: 1px solid #F0E7EC;
+  text-align: center;
+}
+
+.mahasiswa-score-history-result span {
+  color: #988D95;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.mahasiswa-score-history-result strong {
+  margin: 2px 0;
+  color: #B7AAB2;
+  font-size: 24px;
+  line-height: 1.15;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+}
+
+.mahasiswa-score-history-result small {
+  color: #B0A5AC;
+  font-size: 8px;
+}
+
+.mahasiswa-score-history-result.is-published strong {
+  color: #4F8667;
+}
+
+.mahasiswa-score-history-result.is-published small {
+  color: #639276;
+}
+
+.mahasiswa-score-footnote {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 17px;
+  padding: 11px 13px;
+  border-radius: 11px;
+  color: #8B7883;
+  background: #FAF6F8;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.mahasiswa-score-empty {
+  padding: 40px 18px;
+}
+
+@media (max-width: 760px) {
+  .mahasiswa-course-history-header {
+    align-items: flex-start;
+    gap: 11px;
+    padding: 16px;
+  }
+
+  .mahasiswa-course-history-icon {
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+  }
+
+  .mahasiswa-course-history-title h3 {
+    font-size: 14px;
+  }
+
+  .mahasiswa-course-history-count {
+    padding: 6px 8px;
+    font-size: 8px;
+  }
+
+  .mahasiswa-course-history-modules {
+    gap: 11px;
+    padding: 12px;
+  }
+
+  .mahasiswa-module-history {
+    padding: 12px;
+  }
+
+  .mahasiswa-score-history-item {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .mahasiswa-score-history-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .mahasiswa-score-history-result {
+    grid-column: 2;
+    align-items: flex-start;
+    min-height: 0;
+    padding: 9px 0 0;
+    border-top: 1px solid #F0E7EC;
+    border-left: 0;
+    text-align: left;
+  }
+
+  .mahasiswa-score-history-result strong {
+    font-size: 21px;
+  }
+
+  .mahasiswa-score-title-row {
+    gap: 6px;
+  }
+}
+
+@media (max-width: 430px) {
+  .mahasiswa-course-history-header {
+    flex-wrap: wrap;
+  }
+
+  .mahasiswa-course-history-count {
+    margin-left: 51px;
+  }
+
+  .mahasiswa-module-history-heading {
+    align-items: flex-start;
+  }
+
+  .mahasiswa-module-history-heading h4 {
+    font-size: 12px;
+  }
+}
