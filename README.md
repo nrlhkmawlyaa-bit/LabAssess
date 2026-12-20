@@ -41,8 +41,8 @@ Akun berikut disediakan untuk dosen dalam rangka demonstrasi dan evaluasi aplika
 | Informasi | Keterangan |
 |:---|:---|
 | **Role** | Administrator |
-| **Username** | `[ISI USERNAME ADMIN]` |
-| **Password** | `[ISI PASSWORD ADMIN]` |
+| **Username** | `admin` |
+| **Password** | `adminlab2005` |
 | **Website** | [LabAssess](https://labassess.my.id) |
 
 **Panduan Login:**
